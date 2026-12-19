@@ -1,0 +1,8 @@
+{
+  "name": "Al-Hayat Exam & Course Booking",
+  "description": "Class, examination, and Trinity B2 foundation-entry booking portal across Sunderland, Salford, Derby, and Luton.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
